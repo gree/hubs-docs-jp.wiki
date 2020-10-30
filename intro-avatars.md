@@ -34,7 +34,7 @@ Hubsのアバターをカスタマイズする最も簡単な方法は、ベー�
 
 ![ロボットアバターの例](img/intro-hubs-tryquilt.jpeg)
 
-ダウンロード可能な.psdファイルについては、 [高度なアバターカスタマイズ](creators-advanced-avatar-customization.html) のドキュメントを参照してください。
+ダウンロード可能な.psdファイルについては、 [高度なアバターカスタマイズ](creators-advanced-avatar-customization) のドキュメントを参照してください。
 
 ### BoxBotテクスチャを作成する
 
@@ -44,4 +44,4 @@ Hubsのアバターをカスタマイズする最も簡単な方法は、ベー�
 
 ## 高度なアバターのカスタマイズ
 
-テクスチャマップ、ダウンロード可能なテンプレート、独自の3Dモデルを使用するための手順等のHubsのアバターのカスタマイズについての詳しい詳細は、 ドキュメントの [高度なアバターカスタマイズ](creators-advanced-avatar-customization.html) 項目をチェックしてください。
+テクスチャマップ、ダウンロード可能なテンプレート、独自の3Dモデルを使用するための手順等のHubsのアバターのカスタマイズについての詳しい詳細は、 ドキュメントの [高度なアバターカスタマイズ](creators-advanced-avatar-customization) 項目をチェックしてください。
