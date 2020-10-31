@@ -9,7 +9,7 @@
 # ユーザーガイド
 - [ルームの作成と参加](hubs-create-join-rooms)
 - [Hubs の機能](hubs-features)
-- [(アバターリンクを非公開で共有する)](sharing-avatar-links-privately)
+- [アバターリンクを非公開で共有する](sharing-avatar-links-privately)
 - [ユーザー設定](hubs-user-settings)
 - [ルーム設定](hubs-room-settings)
 - [操作マニュアル](hubs-controls)
@@ -30,7 +30,7 @@
 - [シーンを公開する](spoke-publish-scenes)
 
 # クリエイター向け
-- [(高度なアバターのカスタマイズ)](creators-advanced-avatar-customization)
+- [高度なアバターのカスタマイズ](creators-advanced-avatar-customization)
 - [ルームのリンク](creators-linking-rooms)
 - [Blender gITF Exporterの使用](creators-using-the-blender-gltf-exporter)
 - [シーンの最適化](creators-optimization)
