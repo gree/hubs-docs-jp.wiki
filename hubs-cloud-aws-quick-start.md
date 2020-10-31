@@ -8,7 +8,7 @@ sidebar_label: AWSクイックスタート
 2. ハブ用にRoute 53に新しいドメイン名を登録し、ルームの短いパーマリンク用にRoute 53に別のドメイン名を登録します。 我々はパーマリンクドメインに `.link` TLDを使用することを推奨します。 そうすれば、Hubsが `myhub.com` の場合、パーマリンクドメインは `myhub.link`になります。 スタックの作成時にドメインを指定する方法の詳細については、 [ドメインレシピ](./hubs-cloud-aws-domain-recipes) を参照してください。
 3. 右上のコンソールを、スタックをデプロイするリージョンに設定します。
 4. EC2コンソールで、新しいSSHキーペアを作成し、秘密鍵を保存します。 サーバーにアクセスするには、これが必要です。
-5. https://hubs.mozilla.com/cloudに移動し、デプロイするHubs Cloud製品を選択します。
+5. https://hubs.mozilla.com/cloud に移動し、デプロイするHubs Cloud製品を選択します。
 6. 価格を確認してから、「Continue to Subscribe」、ライセンスを受け入れ、「Continue to Configuration」、リージョンを選択、「Continue to Launch」、「Launch」の順に進みます。
 7. CloudFormationで、[Next]をクリックしてスタック作成フォームを取得します。
   - ドメインパラメータの場合：
