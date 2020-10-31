@@ -25,8 +25,8 @@
 - [建築キット](spoke-architecture-kit)
 - [Grid](spoke-grid)
 - [スカイボックス](spoke-skyboxes)
-- [ライティングと影](lighting-and-shadows)
-- [物理とナビゲーション](physics-and-navigation)
+- [ライティングと影](spoke-lighting-and-shadows)
+- [物理とナビゲーション](spoke-physics-and-navigation)
 - [シーンを公開する](spoke-publish-scenes)
 
 # クリエイター向け
