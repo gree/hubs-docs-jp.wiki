@@ -10,11 +10,11 @@ title: ライティングと影
 
 | ライト| 照明効果| 
 | ----------- | ----------- |
-| Ambient Light｜ シーン内のすべてのオブジェクトを照らします。| 
-| Hemisphere Light｜真上からシーンを照らす | 
-| Directional Light｜シーン全体を照らすが、一方向に沿って発光する光 |
-| Spot Light｜方向に沿って発光し、円錐形の中の物体を照らします | 
-| Point Light｜一点から全方向に出射する光源 | 
+| Ambient Light | シーン内のすべてのオブジェクトを照らします。| 
+| Hemisphere Light | 真上からシーンを照らす | 
+| Directional Light | シーン全体を照らすが、一方向に沿って発光する光 |
+| Spot Light | 方向に沿って発光し、円錐形の中の物体を照らします | 
+| Point Light | 一点から全方向に出射する光源 | 
 
 ### 影の設定
 
