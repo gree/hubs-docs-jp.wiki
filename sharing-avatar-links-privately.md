@@ -4,27 +4,30 @@ title: アバターリンクを非公開で共有する
 sidebar_label: アバターリンクを非公開で共有する
 ---
 
-**Do you have a hubs room where you want specific avatars to be available for specific people but not others?**
+**特定のアバターを特定の人だけが利用できるようにしたいが、他の人は利用できないようなHubsルームがありますか？**
 
-**For example: an event where the performer has an exclusive avatar or moderators wear a custom moderator shirt, unavailable to attendees** Read on.
+**例：出演者が専用のアバターを持っていたり、司会者がカスタムの司会者シャツを着ていて、参加者が利用できないようなイベント**
 
-If you [create a custom avatar](./intro-avatars.md), you can create a new avatar, and then send it the .glb or the 2D avatar skin to the event organizers to upload it.
+以下を読んでみてください。
 
-If you want to make it easier on the event organizers, you can create a "dressing room" for special avatars. This is a room, where the different options are on display for people to put on.
 
-### Create a dressing room Instructions
+[カスタムアバターを作成](Intro-avatars)した場合、新しいアバターを作成して、.glbや2Dアバタースキンをイベント主催者に送ってアップロードしてもらうことができます。
 
-1. Create a new Hubs room to be the "dressing room"
-2. Upload the special avatar you want to share, and then find it in your list of "my avatars"
-3. Right click on it and select "copy link location"
+イベント主催者の負担を軽減したい場合は、特別なアバターのための「楽屋」を作成することができます。これは、様々なオプションが表示されている部屋で、試着することができる楽屋です。
 
-![Example get avatar link screenshot](https://hubs.mozilla.com/docs/img/hubs-exclusive-avatars.png)
+### 楽屋を作成する手順
 
-4. go back to the room, and then press CTRL+V (or CMD+V on mac), and a 2D representation of the avatar will appear
-5. Pin this so it doesnt disappear when you leave (point cursor at it, press the space bar, there should be a pin option at the top)
-6. Share the URL to this dressing room with the organizing team, to select an avatar, users just have to point at the one they want and select "use avatar"
+1. 「楽屋」となるHubsの部屋を新設する
+2. 共有したい特別なアバターをアップロードして、「マイアバター」のリストから探します。
+3. 右クリックして「リンク先をコピー」を選択します。
 
-Here's a screencapture of an example "dressing room"
+![アバターリンクのスクリーンショット取得例](https://hubs.mozilla.com/docs/img/hubs-exclusive-avatars.png)
 
-![Example dressing room with custom avatars](https://hubs.mozilla.com/docs/img/hubs-dressing-room.png)
+4. 部屋に戻り、CTRL+V（Macの場合はCMD+V）を押すと、アバターの2D表現が表示されます。
+5. これをPinすることで、部屋を立ち去っても消えなくなります（カーソルを合わせて、スペースバーを押して、オプションの上部にあります）。
+6. この楽屋のURLを主催チームと共有し、アバターを選択するには、ユーザーは自分の好きなものを指差して「アバターを使用」を選択するだけです。
+
+「楽屋」の例のスクリーンショットです
+
+![カスタムアバターを使用した楽屋の例](https://hubs.mozilla.com/docs/img/hubs-dressing-room.png)
 

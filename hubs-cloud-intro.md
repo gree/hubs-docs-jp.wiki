@@ -19,6 +19,6 @@ Hubs Cloudを使用すると、プライベートサーバーで独自のHubsを
 現在、Hubs CloudはAWSとDigitalOceanで提供されています。
 
 Hubsを設定するには：
-  - AWSに関しては、 [AWS クイックスタート](./hubs-cloud-aws-quick-start.md) を参照してください。
-  - DigitalOcean については、 [DigitalOcean Quick Start](./hubs-cloud-do-quick-start.md) を参照してください。
-  - あなたのHubsが立ち上がったら、 [スタート ガイド](./hubs-cloud-getting-started.md) を参照してください。
+  - AWSに関しては、 [AWS クイックスタート](./hubs-cloud-aws-quick-start) を参照してください。
+  - DigitalOcean については、 [DigitalOcean Quick Start](./hubs-cloud-do-quick-start) を参照してください。
+  - あなたのHubsが立ち上がったら、 [スタート ガイド](./hubs-cloud-getting-started) を参照してください。

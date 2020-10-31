@@ -6,7 +6,7 @@ Spokeでは、ゼロから新しいプロジェクトを作成するか、既存
 
 ## 新しいプロジェクトを始める
 
-新しい Spoke プロジェクトを作成するには、 [hubs.mozilla.com/speak](hubs.mozilla.com/spoke) に進み、[Get Started] をクリックします。
+新しい Spoke プロジェクトを作成するには、 [hubs.mozilla.com/spoke](hubs.mozilla.com/spoke) に進み、[Get Started] をクリックします。
 
 ![スポークランディングページ](img/spoke-landing-page.jpeg)
 
@@ -18,7 +18,7 @@ Spokeでは、ゼロから新しいプロジェクトを作成するか、既存
 
 ![スポークテンプレート](img/spoke-template.jpeg)
 
- ここから、シーンをあなたの望むがままにカスタマイズできます！ [コンテンツ](./spoke-adding-scene-content.md) をあなたのシーンに追加するか、 [アーキテクチャキット](./spoke-architecture-kit.md)で家を構築してみてください。<video autoplay loop muted controls> <source src="img/spoke-rock-kit.mp4" type="video/mp4"> 
+ ここから、シーンをあなたの望むがままにカスタマイズできます！ [コンテンツ](./spoke-adding-scene-content) をあなたのシーンに追加するか、 [アーキテクチャキット](spoke-architecture-kit)で家を構築してみてください。<video autoplay loop muted controls> <source src="img/spoke-rock-kit.mp4" type="video/mp4"> 
 
 ![スポークインターフェイスのスクリーンショット](img/spoke-interface.jpeg) お使いのブラウザはHTML5ビデオをサポートしていません。 </video>
 

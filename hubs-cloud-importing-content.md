@@ -6,15 +6,14 @@ sidebar_label: コンテンツのインポート
 
 Hubs Cloudにインポートできる2つの形式は **avatars (アバター)** と **scenes (シーン)**です。 アバターは、ロボット、人間、そしてアヒルような訪問者が着用する事ができる3Dフィギュアです。そして、シーンはルーム用のインテリアや景観等を視覚的に見せる3D環境です。
 
-Mozillaは、あなたのHubsの初期コンテンツとしてインポートできる多くの [Asset Packs](./hubs-cloud-asset-packs.md) を提供しています。 さらに、作成したカスタムコンテンツを
+Mozillaは、あなたのHubsの初期コンテンツとしてインポートできる多くの [Asset Packs](./hubs-cloud-asset-packs) を提供しています。 さらに、作成したカスタムコンテンツを
 
-hubs.mozilla にインポートするか、[](https://hubs.mozilla.com)ハブで利用可能な [Scene Editor](./hubs-cloud-enable-scene-editor.md) などのツールを使用する事ができます。 シーンエディターの詳細については、 [Spokeドキュメント](http://hubs.local:3000/docs/docs/spoke-creating-projects.html)[^1] を参照してください。</p> 
-
+hubs.mozilla にインポートするか、[](https://hubs.mozilla.com)ハブで利用可能な [Scene Editor](./hubs-cloud-enable-scene-editor) などのツールを使用する事ができます。 シーンエディターの詳細については、 [Spokeドキュメント](spoke-creating-projects)[^1] を参照してください。</p> 
 
 
 ### 管理者インポートツール
 
-コンテンツのインポートを開始するには、Admin Consoleから\[Import Content\](コンテンツのインポート)ツールに移動します。 管理コンソールへのアクセス方法を覚えていない場合は、 [Hubs Cloudスタートガイド](./hubs-cloud-getting-started.md) を参照してください。
+コンテンツのインポートを開始するには、Admin Consoleから\[Import Content\](コンテンツのインポート)ツールに移動します。 管理コンソールへのアクセス方法を覚えていない場合は、 [Hubs Cloudスタートガイド](./hubs-cloud-getting-started) を参照してください。
 
 ![Hubs Cloudインポートコンテンツ](img/hubs-cloud-import-content.jpeg)
 
@@ -22,7 +21,7 @@ hubs.mozilla にインポートするか、[](https://hubs.mozilla.com)ハブで
 
 ![Hubs CloudインポートコンテンツURL](img/hubs-cloud-import-content-url.jpeg)
 
-カンマで区切られたURLを他のハブのシーンやアバターに入力することができます ([example scene](https://hubs.mozilla.com/scenes/rWgv5zN/winter-cheer), [example avatar](https://hubs.mozilla.com/avatars/PcJ8Sxb))。 または、 [アセットパック](./hubs-cloud-asset-packs.md) へのリンクを指定することもできます。
+カンマで区切られたURLを他のハブのシーンやアバターに入力することができます ([example scene](https://hubs.mozilla.com/scenes/rWgv5zN/winter-cheer), [example avatar](https://hubs.mozilla.com/avatars/PcJ8Sxb))。 または、 [アセットパック](./hubs-cloud-asset-packs) へのリンクを指定することもできます。
 
 コンテンツURLを指定すると、インポートする予定のコンテンツのプレビューが表示されます。 次に、特定のアイテムを除外するか含めるかを選択し、特別なタグを設定できます。
 
@@ -41,7 +40,7 @@ hubs.mozilla にインポートするか、[](https://hubs.mozilla.com)ハブで
 - 訪問者がリスキンしやすくなるように、最低でも１つの **Base**アバターをインポートしましょう。
 - 任意で １つ以上のアイテムに**Feature**を設定し、それらのアイテムが訪問者に見つけやすくしましょう。
 
-特殊タグの詳細については、 [コンテンツの管理](./hubs-cloud-managing-content.md) を参照してください。
+特殊タグの詳細については、 [コンテンツの管理](./hubs-cloud-managing-content) を参照してください。
 
 
 
@@ -51,5 +50,4 @@ hubs.mozilla にインポートするか、[](https://hubs.mozilla.com)ハブで
 
 
 
-[^1]:    
-    'Spoke' は [hubs.mozilla.com](https://hubs.mozilla.com)の Scene Editor で使用される Mozilla 商標の名前です。
+[^1]: 'Spoke' は [hubs.mozilla.com](https://hubs.mozilla.com)の Scene Editor で使用される Mozilla 商標の名前です。

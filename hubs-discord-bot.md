@@ -14,7 +14,7 @@ Hubs Discordボットを使用すると、HubsルームをDiscordチャットサ
 * 誰かがHubsルームに参加したり、Hubsルームから退出したときに、Discordチャンネルに投稿します <iframe width="560" height="315" src="https://www.youtube.com/embed/5HtRJolThZ8" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen mark="crwd-mark"></iframe>
 
 ## セットアップ
-Hubs Cloudを使用していますか？ [Hubs Cloud serverにボットを追加](./hubs-cloud-discord-bot.md) できます
+Hubs Cloudを使用していますか？ [Hubs Cloud serverにボットを追加](hubs-cloud-discord-bot) できます
 
 1. [こちら](https://discordapp.com/oauth2/authorize?client_id=509129921826914304&permissions=536890368&scope=bot) をクリックしてあなたのDiscordサーバーにHubsのボットを招待します
 2. Hubsを実行するチャンネルを(複数)選択するか、新しいチャンネルを(複数)作成します

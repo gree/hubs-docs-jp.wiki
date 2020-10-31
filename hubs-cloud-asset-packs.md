@@ -6,7 +6,7 @@ sidebar_label: Asset Packs
 
 Hubsに簡単にインポートできるアバターとシーンのコレクションをまとめてあります。 このコンテンツは [Creative Commons 3](https://creativecommons.org/licenses/by/3.0/deed.ja) ライセンスとなります。 帰属とライセンス準拠は、コンテンツがユーザーに表示されたとき、Hubs Cloudによって自動的にあつかわれることになります。
 
-これらのアセットパックをインポートするには、[Import Content](./hubs-cloud-importing-content.md)ツールの[Admin Console](./hubs-cloud-getting-started.md)で、以下に指定したパックのURLを指定するだけです。 URLを入力すると、パックの内容をプレビューし、インポートするアイテムを選択することができます。
+これらのアセットパックをインポートするには、[Import Content](./hubs-cloud-importing-content)ツールの[Admin Console](./hubs-cloud-getting-started)で、以下に指定したパックのURLを指定するだけです。 URLを入力すると、パックの内容をプレビューし、インポートするアイテムを選択することができます。
 
 ## アバターパック
 

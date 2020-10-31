@@ -12,11 +12,11 @@ sidebar_label: よくある質問
 
 ## サーバのサイズを t3.micro から c4.large に変更する方法
 
-[スタックの更新](./hubs-cloud-aws-updating-the-stack.md)ドキュメント を確認してください。
+[スタックの更新](./hubs-cloud-aws-updating-the-stack)ドキュメント を確認してください。
 
 ## 実行中のサーバーの数を変更できますか?
 
-はい、Enterpriseでは可能です。 [スタックの更新](./hubs-cloud-aws-updating-the-stack.md).
+はい、Enterpriseでは可能です。 [スタックの更新](./hubs-cloud-aws-updating-the-stack).
 
 Personalの方はできません。
 
@@ -30,10 +30,10 @@ Personalの方はできません。
 
 ## Hubs CloudはAWSにいくらかかりますか？
 
-**推定** ガイドをご覧ください: [推定コストチャート (アルファ)](./hubs-cloud-aws-estimated-cost-charts.md)
+**推定** ガイドをご覧ください: [推定コストチャート (アルファ)](./hubs-cloud-aws-estimated-cost-charts)
 
 ## 聞きたい質問が無いですか？
 
-Hubsについて質問がある場合は、 [Hubsよくある質問](./hubs-cloud-faq.md) を参照してください。
+Hubsについて質問がある場合は、 [Hubsよくある質問](./hubs-cloud-faq) を参照してください。
 
-Hubs CloudをAWSにデプロイすることについて質問がある場合は、 [AWSトラブルシューティングガイド](./hubs-cloud-aws-troubleshooting.md) を参照してください。
+Hubs CloudをAWSにデプロイすることについて質問がある場合は、 [AWSトラブルシューティングガイド](./hubs-cloud-aws-troubleshooting) を参照してください。

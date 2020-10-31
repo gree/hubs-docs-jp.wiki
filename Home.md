@@ -9,7 +9,7 @@
 # ユーザーガイド
 - [ルームの作成と参加](hubs-create-join-rooms)
 - [Hubs の機能](hubs-features)
-- [(アバターリンクを非公開で共有する)](sharing-avatar-links-privately)
+- [アバターリンクを非公開で共有する](sharing-avatar-links-privately)
 - [ユーザー設定](hubs-user-settings)
 - [ルーム設定](hubs-room-settings)
 - [操作マニュアル](hubs-controls)
@@ -25,8 +25,8 @@
 - [建築キット](spoke-architecture-kit)
 - [Grid](spoke-grid)
 - [スカイボックス](spoke-skyboxes)
-- [ライティングと影](lighting-and-shadows)
-- [(物理とナビゲーション)](physics-and-navigation)
+- [ライティングと影](spoke-lighting-and-shadows)
+- [Floorplan要素(物理とナビゲーション)](spoke-physics-and-navigation)
 - [シーンを公開する](spoke-publish-scenes)
 
 # クリエイター向け
@@ -39,7 +39,7 @@
 # 開発者向け
 - [システム概要](dev-system-overview)
 - [カスタムクライアントをビルド](build-custom-client)
-- [貢献する](contributing)
+- [貢献する](dev-contributing)
 - [クエリ文字列パラメータ](hubs-query-string-parameters) 
 
 # Hubs Cloud

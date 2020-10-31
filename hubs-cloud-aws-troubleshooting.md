@@ -91,20 +91,20 @@ SSL 証明書の認証に問題があります。
 
 スタック作成時に「オフラインモード」を選択しましたか? その場合、正しくデプロイされており、サーバーが実行されていません!
 
-「オンライン」にするためには[スタックガイドの更新](./hubs-cloud-aws-updating-the-stack.md) に従って実行します。 再度「オフライン」にしたい場合は、同じプロセスに従って「オフライン」を選択します。
+「オンライン」にするためには[スタックガイドの更新](hubs-cloud-aws-updating-the-stack) に従って実行します。 再度「オフライン」にしたい場合は、同じプロセスに従って「オフライン」を選択します。
 
 サーバーがオフラインのときにトラフィックをリダイレクトするURLを指定して、このエラーページを避けることもできます。
 
 ## 私たちのユーザーが「Unable to connect to this room, please try again later.」と表示されます。
 
-このエラーは Hubs Cloud バージョン 1.1.0 で修正され、TURN サーバが追加されました。 1.0.0 から 1.1.1.0 にアップグレードする必要があります。 [新しいスタックリリースにアップグレード](./hubs-cloud-aws-updating-the-stack.html#upgrade-to-a-new-stack-release) で解説されているプロセスに従ってください。
+このエラーは Hubs Cloud バージョン 1.1.0 で修正され、TURN サーバが追加されました。 1.0.0 から 1.1.1.0 にアップグレードする必要があります。 [新しいスタックリリースへのアップグレード](hubs-cloud-aws-updating-the-stack#新しいスタックリリースへのアップグレード) で解説されているプロセスに従ってください。
 
-そして、 [バージョン1.1.0を使用しているかどうかを確認してください](./hubs-cloud-aws-updating-the-stack.html#check-if-youre-on-version-110)
+そして、 [バージョン1.1.0を使用しているかどうかを確認してください](hubs-cloud-aws-updating-the-stack#バージョン1.1.0の場合での確認)
 
 ## どうすればバージョン1.1.0になっている事を確認できますか？
 
-こちらに記載しているステップを確認してください。[バージョン1.1.0を使用しているかどうかを確認](./hubs-cloud-aws-updating-the-stack.html#check-if-youre-on-version-110)
+こちらに記載しているステップを確認してください。[バージョン1.1.0を使用しているかどうかを確認](hubs-cloud-aws-updating-the-stack#バージョン1.1.0の場合での確認)
 
 ## 解決策が見つかりませんか？
 
-ご連絡お願いします！ hubs-support@mozilla.com
+他のドキュメントで必要なものが見つからない場合は、連絡を取る方法については [ヘルプページ](https://hubs.mozilla.com/docs/help.html) を参照してください。

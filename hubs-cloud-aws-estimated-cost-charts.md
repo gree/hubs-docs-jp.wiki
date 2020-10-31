@@ -13,7 +13,7 @@ Hubsの使い方は人それぞれなので、コストを予測することは�
 - [AWS Cost Explorer](https://console.aws.amazon.com/billing/home)
 - [AWS Cost Explorer Documentation](https://docs.aws.amazon.com/awsaccountbilling/latest/aboutv2/ce-what-is.html)
 
-## [Hubs Cloud AWSコスト](./hubs-cloud-aws-costs.md)のAWSコストに影響を与える要素
+## [Hubs Cloud AWSコスト](hubs-cloud-aws-costs)のAWSコストに影響を与える要素
 
 - AWS EC2のサーバタイプ
 - サーバー数

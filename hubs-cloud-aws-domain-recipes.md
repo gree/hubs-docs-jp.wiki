@@ -93,7 +93,7 @@ AWSでHubs Cloudのスタックを作成する場合、以下のドメインを�
   - **Short Link Domain**: `myhub.link`
   - **Outgoing Email Domain**: `mysite-mail.com`
   - **Outgoing Email Subdomain Prefix**: `mail`
-- [既存のドメインを使用する](./hubs-cloud-aws-existing-domain.md) の SSL 証明書のステップに従ってください。
+- [既存のドメインを使用する](./hubs-cloud-aws-existing-domain) の SSL 証明書のステップに従ってください。
 
 ### レシピ5：Route 53管理下ではないサブドメイン
 
@@ -113,4 +113,4 @@ AWSでHubs Cloudのスタックを作成する場合、以下のドメインを�
   - **Short Link Domain**: `myhub.link`
   - **Outgoing Email Domain**: `mysite-mail.com`
   - **Outgoing Email Subdomain Prefix**: `mail`
-- [既存のドメインを使用する](./hubs-cloud-aws-existing-domain.md) の SSL 証明書のステップに従ってください。
+- [既存のドメインを使用する](./hubs-cloud-aws-existing-domain) の SSL 証明書のステップに従ってください。

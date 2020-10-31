@@ -4,7 +4,7 @@ title: 見た目と印象のカスタマイズ
 sidebar_label: 見た目と印象のカスタマイズ
 ---
 
-Hubsの外観を完全にカスタマイズできます。 まず、 [管理コンソール](./hubs-cloud-getting-started.md) を開き、 **App Settings** (アプリ設定)を選択します。
+Hubsの外観を完全にカスタマイズできます。 まず、 [管理コンソール](./hubs-cloud-getting-started) を開き、 **App Settings** (アプリ設定)を選択します。
 
 ![Hubs Cloudアプリの設定](img/hubs-cloud-app-settings.jpeg)
 

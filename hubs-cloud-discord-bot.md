@@ -1,12 +1,10 @@
 ---
 id: hubs-cloud-discord-bot
-title:
-  レシピ:Discordボット
-sidebar_label:
-  レシピ:Discordボット
+title: レシピ:Discordボット
+sidebar_label: レシピ:Discordボット
 ---
 
-Discordサーバーをお持ちの場合は、Hubsクラウドサーバーに [Hubs Discord Bot](./hubs-discord-bot.md) をインストールできます。
+Discordサーバーをお持ちの場合は、Hubsクラウドサーバーに [Hubs Discord Bot](hubs-discord-bot) をインストールできます。
 
 ## Discordのセットアップ
 
@@ -30,7 +28,7 @@ Discordサーバーをお持ちの場合は、Hubsクラウドサーバーに [H
 
 ## キー設定
 
-まず、[Admin Console](./hubs-cloud-getting-started.md)に移動し、"Server Settings"-> "API Keys "の下で、**Discord Client ID**を設定する必要があります。 md">Admin Console</a>に移動し、"サーバー設定" -> "API Keys "で**Discord Client ID**、**Discord Client Secret**、**Discord Bot Token**を設定する必要があります。
+まず、[Admin Console](hubs-cloud-getting-started)に移動し、"Server Settings"-> "API Keys "の下で、**Discord Client ID**を設定する必要があります。 md">Admin Console</a>に移動し、"サーバー設定" -> "API Keys "で**Discord Client ID**、**Discord Client Secret**、**Discord Bot Token**を設定する必要があります。
 
 ![Discord管理者構成](img/discord-admin-configs.jpeg)
 
@@ -46,7 +44,7 @@ Discordサーバーをお持ちの場合は、Hubsクラウドサーバーに [H
 
 Hubs Discord BotをHubs Cloudサーバーの1つにインストールします。
 
-続行するには、まずサーバーの1つにSSH接続します。 SSH 経由でサーバーにアクセスするには、 [管理コンソール](./hubs-cloud-getting-started.md) で **Server Access** を選択し、ガイドに従います。 デフォルトで2要素認証(2FA)が設定されているため、サーバーに接続するには、Google認証システムのようなアプリケーションがインストールされた2FAデバイスが必要です。
+続行するには、まずサーバーの1つにSSH接続します。 SSH 経由でサーバーにアクセスするには、 [管理コンソール](hubs-cloud-getting-started) で **Server Access** を選択し、ガイドに従います。 デフォルトで2要素認証(2FA)が設定されているため、サーバーに接続するには、Google認証システムのようなアプリケーションがインストールされた2FAデバイスが必要です。
 
 サーバーに接続したら、コマンドシェルで次のコマンドを入力します。
 

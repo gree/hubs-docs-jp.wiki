@@ -6,9 +6,9 @@ sidebar_label: 管理者の追加
 
 Hubsの管理者には、完全なアクセス権があります。 以下の操作が実行可能です：
 
-- [管理コンソール](./hubs-cloud-getting-started.md) にアクセスして、システム設定とアプリの設定を更新できます。
-- [コンテンツライブラリの管理](./hubs-cloud-managing-content.md) と [コンテンツのインポート](./hubs-cloud-importing-content.md)。
-- [シーンエディター](./spoke-creating-projects.md) にアクセスして、設定に関係なく新しいシーンを作成および公開できます。
+- [管理コンソール](./hubs-cloud-getting-started) にアクセスして、システム設定とアプリの設定を更新できます。
+- [コンテンツライブラリの管理](./hubs-cloud-managing-content) と [コンテンツのインポート](./hubs-cloud-importing-content)。
+- [シーンエディター](./spoke-creating-projects) にアクセスして、設定に関係なく新しいシーンを作成および公開できます。
 
 他のアカウントに管理アクセスを割り当てるには、アカウントIDを取得し、管理コンソールで管理者権限を割り当てる必要があります。
 

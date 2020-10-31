@@ -5,7 +5,7 @@ sidebar_label:
   上級者:SSHアクセス
 ---
 
-SSH 経由でサーバーにアクセスするには、 [管理コンソール](./hubs-cloud-getting-started.md) で **Server Access** を選択し、ガイドに従います。 デフォルトで2要素認証(2FA)が設定されているため、サーバーに接続するには、Google認証システムのようなアプリケーションがインストールされた2FAデバイスが必要です。
+SSH 経由でサーバーにアクセスするには、 [管理コンソール](./hubs-cloud-getting-started) で **Server Access** を選択し、ガイドに従います。 デフォルトで2要素認証(2FA)が設定されているため、サーバーに接続するには、Google認証システムのようなアプリケーションがインストールされた2FAデバイスが必要です。
 
 サーバーは [Ubuntu 18.04 Bionic Beaver](http://releases.ubuntu.com/18.04/) で実行されています。
 
