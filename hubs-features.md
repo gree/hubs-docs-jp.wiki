@@ -1,9 +1,9 @@
 ---
 id: hubs-features
-title: ハブの機能
+title: Hubsの機能
 ---
 
-![ハブの画像](img/hubs-user-interface.jpeg)
+![Hubsの画像](img/hubs-user-interface.jpeg)
 
 ## ユーザーインターフェース
 
@@ -44,7 +44,7 @@ title: ハブの機能
 
 ### オブジェクトメニュー
 
-![ハブの画像](img/hubs-object-menu.jpeg)
+![Hubsの画像](img/hubs-object-menu.jpeg)
 
 1. __Pin: (ピン)__  あなたが退室ときにオブジェクトがルームに留まるようにします。 デフォルトでは、オーナーが終了するとオブジェクトは非表示になります。
 2. __Target: (ターゲット)__ オブジェクトにフォーカスされたビューを開きます。
