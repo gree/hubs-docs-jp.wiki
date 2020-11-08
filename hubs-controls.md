@@ -283,7 +283,7 @@ Viveを使用している場合は、上記の [キーボードキー](#keyboard
     <tr>
         <td>テレポート</td>
         <td>
-        引き金
+        トリガー
         </td>
         <td></td>
     </tr>
@@ -388,7 +388,7 @@ Windows Mixed Reality headsetを使用している場合は、上記の [キー�
     </tr>
     <tr>
         <td>ボタンを押す</td>
-        <td>引き金</td>
+        <td>トリガー</td>
         <td>カーソルがボタン上にある間</td>
     </tr>
     <tr>
