@@ -11,7 +11,7 @@ Hubsに公開すると、あなたのシーンには固有のURLがあります�
 
 ![Hubsの画像](img/spoke-scene-remixing.jpeg)
 
-シーンをHubsにエクスポートする前に、必ずフロアプラン(移動行動範囲)を生成してください。 この詳細については、 [Floorplan](spoke-physics-and-navigation) をご覧ください。
+シーンをHubsにエクスポートする前に、必ず Floorplan (訳注：床に設定する移動行動範囲)を生成してください。 この詳細については、 [Floorplan](spoke-physics-and-navigation) をご覧ください。
 
 右上隅にある[Publish to Hubs...]ボタンをクリックします。 シーンの名前を変更するプロンプトが表示されます。
 
