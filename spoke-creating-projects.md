@@ -6,7 +6,7 @@ Spokeでは、ゼロから新しいプロジェクトを作成するか、既存
 
 ## 新しいプロジェクトを始める
 
-新しい Spoke プロジェクトを作成するには、 [hubs.mozilla.com/spoke](hubs.mozilla.com/spoke) に進み、[Get Started] をクリックします。
+新しい Spoke プロジェクトを作成するには、 [hubs.mozilla.com/spoke](https://hubs.mozilla.com/spoke) に進み、[Get Started] をクリックします。
 
 ![スポークランディングページ](img/spoke-landing-page.jpeg)
 
