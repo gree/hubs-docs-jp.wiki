@@ -25,7 +25,6 @@ Hubsのアバターをカスタマイズする最も簡単な方法は、ベー�
 <video autoplay loop muted controls>
   <source src="img/hubs-reskin-avatar.mp4" type="video/mp4">
   <img src="img/intro-custom-avatar.jpeg" alt="アバターのカスタマイズ画面のスクリーンショット">
-  お使いのブラウザはHTML5ビデオをサポートしていません。
 </video>
 
 ### ロボットテクスチャを作成する
