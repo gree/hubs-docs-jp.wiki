@@ -12,7 +12,7 @@ Hubsには、訪問者がメディアブラウザを使用してルームにス�
 
 ただし、これらのさまざまなコンテンツタブをハブで有効にする前に、統合を有効にするために必要なAPIキーを追加する必要があります。
 
-[管理コンソール](./hubs-cloud-getting-started) で、 **Server Settings** (サーバー設定) を選択します。
+[Admin Console](./hubs-cloud-getting-started) で、 **Server Settings** (サーバー設定) を選択します。
 
 ![ハブクラウド ](img/hubs-cloud-server-settings.jpeg)
 

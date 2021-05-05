@@ -12,7 +12,7 @@ sidebar_label:
 
 ただし、新しく作成されたルームのすべての訪問者に対してすべての権限を有効にする必要がある場合があります。 たとえば、Hubsのすべての訪問者がメディアの生成や描画などの機能を責任を持って使用することを信頼できます。
 
-新しいルームのデフォルトの権限をより寛容に変更するため。 まず、 [管理コンソール](hubs-cloud-getting-started) を開き、 **App Settings** (アプリ設定)を選択します。
+新しいルームのデフォルトの権限をより寛容に変更するため。 まず、 [Admin Console](hubs-cloud-getting-started) を開き、 **App Settings** (アプリ設定)を選択します。
 
 ![Hubs Cloudアプリの設定](img/hubs-cloud-app-settings.jpeg)
 

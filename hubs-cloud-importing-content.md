@@ -13,7 +13,7 @@ hubs.mozilla にインポートするか、[](https://hubs.mozilla.com)ハブで
 
 ### 管理者インポートツール
 
-コンテンツのインポートを開始するには、Admin Consoleから\[Import Content\](コンテンツのインポート)ツールに移動します。 管理コンソールへのアクセス方法を覚えていない場合は、 [Hubs Cloudスタートガイド](./hubs-cloud-getting-started) を参照してください。
+コンテンツのインポートを開始するには、Admin Consoleから\[Import Content\](コンテンツのインポート)ツールに移動します。 Admin Consoleへのアクセス方法を覚えていない場合は、 [Hubs Cloudスタートガイド](./hubs-cloud-getting-started) を参照してください。
 
 ![Hubs Cloudインポートコンテンツ](img/hubs-cloud-import-content.jpeg)
 

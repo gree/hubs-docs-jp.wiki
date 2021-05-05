@@ -22,5 +22,5 @@ sidebar_label: AWSクイックスタート
 9. スタックが `Administrator Email Address`に作成されている間、確認メールが届きます。 そのアドレスを確認するために必ずクリックしてください
 10. スタックが作成された後：
   - プライマリドメインでサイトにアクセスします。 20秒か30秒後にはアップされているはずです。
-  - `Administrator Email Address` でログインします。 Hubs Cloud管理コンソールが表示されます。
+  - `Administrator Email Address` でログインします。 Hubs CloudAdmin Consoleが表示されます。
   - セットアッププロセスを続行します。 ドキュメンテーションは、 [Hubs Cloud](./hubs-cloud-getting-started) ガイドにあります。

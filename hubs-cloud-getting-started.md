@@ -4,13 +4,13 @@ title: Hubs Cloud をはじめよう
 sidebar_label: はじめに
 ---
 
-Hubs Cloudに初めてログインすると、Hubs Cloud管理コンソールが表示されます。 次のようになります。
+Hubs Cloudに初めてログインすると、Hubs CloudAdmin Consoleが表示されます。 次のようになります。
 
 ![ハブクラウド管理ランディング](img/hubs-cloud-admin-landing.jpeg)
 
 その場合、おめでとうございます！ MozillaのHubsを使用して、独自のソーシャルVRハブを正常にデプロイしました。
 
-サイトに移動し、上部のナビゲーションバーで[管理者]リンクを探すことで、いつでも管理コンソールに戻ることができます。
+サイトに移動し、上部のナビゲーションバーで[管理者]リンクを探すことで、いつでもAdmin Consoleに戻ることができます。
 
 ![ハブクラウド管理バー](img/hubs-cloud-admin-bar.jpeg)
 

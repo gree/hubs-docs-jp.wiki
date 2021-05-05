@@ -12,7 +12,7 @@ HubsとSpokeでは、訪問者は自分のアバターとシーンを作成で�
 
 訪問者がカスタムアバターやシーンを作成するとき それらは *remixable* (リミックス可能)  や *promotable*  (プロモーション可能) としてマークするオプションが提供されています。 *Remixable*コンテンツにはCreative Commons 3ライセンスが付与されているため、他の人が自由に使用したり変更したりすることができます。 承認されると、ライブラリ内のコンテンツは、メディアブラウザなどのツールを介してユーザーが見つけることができます。
 
-*Promotable* としてマークされたすべてのコンテンツは、作成または更新されたときに **Pending Scene/Avatar Queue**  (待機中のシーン・アバターキュー) に追加されます。 これらのキューは [管理コンソール](./hubs-cloud-getting-started) で確認できます。
+*Promotable* としてマークされたすべてのコンテンツは、作成または更新されたときに **Pending Scene/Avatar Queue**  (待機中のシーン・アバターキュー) に追加されます。 これらのキューは [Admin Console](./hubs-cloud-getting-started) で確認できます。
 
 ![Hubs Cloud Pending Queueメニュー](img/hubs-cloud-pending-queue-menu.jpeg)
 
@@ -26,7 +26,7 @@ HubsとSpokeでは、訪問者は自分のアバターとシーンを作成で�
 
 - **Denying (拒否) する事で** アイテムはキューから削除され、コンテンツライブラリに追加される事はありません。 アイテムは削除されず、URLを持っているすべてのユーザーがアクセスできます。 ただし、訪問者はメディアブラウザを介してそれを見つけることができません。
 
-管理コンソールの **Approved Scenes (承認済みシーン) ** と **Approved Avatars (承認済みアバター)** パネルを介して、コンテンツライブラリ内のすべての承認済みコンテンツを閲覧できます。
+Admin Consoleの **Approved Scenes (承認済みシーン) ** と **Approved Avatars (承認済みアバター)** パネルを介して、コンテンツライブラリ内のすべての承認済みコンテンツを閲覧できます。
 
 ### Featured (注目) コンテンツ
 

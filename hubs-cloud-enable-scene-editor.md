@@ -8,7 +8,7 @@ Hubs Cloudには、 [Scene Editor](spoke-creating-projects) と呼ばれる **Sp
 
 デフォルトでは、管理者以外は無効になっています。 Hubsの使用時にユーザーがカスタムシーンを作成および編集できるようにする場合は、すべてのユーザーに対してシーンエディターを有効にすることができます。
 
-まず、 [管理コンソール](hubs-cloud-getting-started) を開き、 **App Settings** (アプリ設定)を選択します。
+まず、 [Admin Console](hubs-cloud-getting-started) を開き、 **App Settings** (アプリ設定)を選択します。
 
 ![Hubs Cloudアプリの設定](img/hubs-cloud-app-settings.jpeg)
 

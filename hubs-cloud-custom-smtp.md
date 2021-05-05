@@ -8,7 +8,7 @@ sidebar_label:
 
 AWSなどの一部のクラウドプロバイダーでサーバーをセットアップすると、クラウドプロバイダーのメールサービスでSMTPが自動的にセットアップされます。 別のメールプロバイダーを使用している場合は、独自のカスタムSMTP設定を設定できます。
 
-[管理コンソール](./hubs-cloud-getting-started) で、 **Server Settings** (サーバー設定) を選択します。
+[Admin Console](./hubs-cloud-getting-started) で、 **Server Settings** (サーバー設定) を選択します。
 
 ![ハブクラウド ](img/hubs-cloud-server-settings.jpeg)
 
