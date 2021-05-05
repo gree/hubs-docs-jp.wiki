@@ -38,7 +38,7 @@
 
 # 開発者向け
 - [システム概要](dev-system-overview)
-- [カスタムクライアントをビルド](build-custom-client)
+- [カスタムクライアントをビルド](dev-build-custom-client)
 - [貢献する](contributing)
 - [クエリ文字列パラメータ](hubs-query-string-parameters) 
 
