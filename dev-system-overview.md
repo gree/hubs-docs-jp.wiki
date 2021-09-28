@@ -7,7 +7,7 @@ title: システムの概要
 
 - [https://hubs.mozilla.com/docs/system-overview.html](https://hubs.mozilla.com/docs/system-overview.html)
 
- (2021/9/28)英語版に大幅改訂がありましたが、経緯を理解する上で重要な内容が含まれていますので旧版は文末に移動して保存してあります。
+ (訳注2021/9/28)英語版に大幅改訂がありましたが、経緯を理解する上で重要な内容が含まれていますので旧版は文末に移動して保存してあります。
 
 
 ## クライアント
