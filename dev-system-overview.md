@@ -4,8 +4,11 @@ title: システムの概要
 ---
 
 # システム概要
- (2021/9/28)英語版に大幅改訂がありましたので、旧版は文末に移動してあります。
-[https://hubs.mozilla.com/docs/system-overview.html](https://hubs.mozilla.com/docs/system-overview.html)
+
+- [https://hubs.mozilla.com/docs/system-overview.html](https://hubs.mozilla.com/docs/system-overview.html)
+
+ (2021/9/28)英語版に大幅改訂がありましたが、経緯を理解する上で重要な内容が含まれていますので旧版は文末に移動して保存してあります。
+
 
 ## クライアント
 ユーザーが目にするほとんどすべてのものをレンダリングします。HTMLページはretculumによって提供されていますが、クライアントから生成されています。
@@ -55,7 +58,7 @@ Voice, video and audio traffic is handled via WebRTC Server based on the open so
 <!-- For persistent state, we're not doing anything fancy. We have a postgresql database behind reticulum and a file store for the two methods of durable storage. Reticulum manages both. When you update permanent room state, such as pin objects, etc, you are interfacing with APIs in reticulum to update bits on those two backing stores.-->
 持続的なstateを維持するために、Hubsは派手なことはしていません。耐久性のある保管方法として2つ、reticulumの後ろにはpostgresqlのデータベースがあり、さらにファイルストアがあります。reticulumはその両方を管理します。ピン・オブジェクトなどの永続的な部屋の状態を更新するときは、これらの2つのバックアップ・ストアのビットを更新するために、reticulumではAPIを使ってやり取りしています。
 
-# 旧版（ディスコードより）
+# 旧版（Discordより）
 
 私たちのネットワークトポロジーは少し変です。 ユーザーとユーザーの通信に関連する2つのバックエンドサービスがあります。 １つは、erlang/elixir/phoenixノードのメッシュネットワークでユーザー間の非音声/動画トラフィックを担当しているReticulumです。 ルームに接続すると、このメッシュ上の負荷分散ノードにWebSocket経由で接続し、phoenix channelsと呼ばれるPub/Subシステムを介して、ルームの中にいる全ユーザー間で中継されます。 一方、音声とビデオの場合は、JanusとJanusプラグインを実行している共有SFUノードにも接続されています（したがって、すべてのユーザーが部屋で同じ物理ノードに接続され、音声/ビデオリレーが行われます）。 P2Pトラフィックはありません。 運用上すべてがopsリポジトリに取り込まれます。
 
