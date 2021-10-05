@@ -80,5 +80,5 @@
 - [DigitalOceanクイックスタート](hubs-cloud-do-quick-start)
 
 # 日本語追加ドキュメント
-- Reticulum
+- [Reticulum ReadMe](Reticulum-ReadMe)
 - Dialog
