@@ -78,3 +78,7 @@
 
 # Hubs Cloud DigitalOcean
 - [DigitalOceanクイックスタート](hubs-cloud-do-quick-start)
+
+# 日本語追加ドキュメント
+- Reticulum
+- Dialog
