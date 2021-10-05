@@ -86,6 +86,6 @@
 - [[Hubs Permission List (pending)]]
 
 # 日本語追加ドキュメント
-- Reticulum ReadMe
+- [Reticulum ReadMe](Reticulum-ReadMe.md)
 - Dialog ReadMe
 
