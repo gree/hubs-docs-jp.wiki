@@ -84,3 +84,8 @@
 - [Discord integration design doc](https://github.com/MozillaReality/hubs-discord-bot/wiki/Discord-Bot-Design-Document)
 - [content-guidelines](creators-content-guidelines)
 - [[Hubs Permission List (pending)]]
+
+# 日本語追加ドキュメント
+- Reticulum ReadMe
+- Dialog ReadMe
+
