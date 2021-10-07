@@ -1,6 +1,8 @@
 # Hubs変更履歴
 
 このドキュメントは原作 [CHANGELOG](https://github.com/mozilla/hubs-cloud/blob/master/CHANGELOG.md) を翻訳したものです。最新の情報は原作をご参照ください。
+
+
 This document is a translation of the original [CHANGELOG](https://github.com/mozilla/hubs-cloud/blob/master/CHANGELOG.md). Please refer to the original for the latest.
 
 2021-08-24
