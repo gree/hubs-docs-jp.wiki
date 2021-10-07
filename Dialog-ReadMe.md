@@ -1,4 +1,5 @@
-このドキュメントは [Dialog README](https://github.com/mozilla/dialog/blob/master/README.md) を翻訳したものです。
+このドキュメントは原作 [Dialog README](https://github.com/mozilla/dialog/blob/master/README.md) を翻訳したものです。  
+This document is a translation of the original [Dialog README](https://github.com/mozilla/dialog/blob/master/README.md). Please refer to the original for the latest information.
 
 # dialog
 <!--Mediasoup based WebRTC SFU for Mozilla Hubs.-->
