@@ -1,14 +1,15 @@
 このドキュメントは [Reticulum README](https://github.com/mozilla/reticulum/blob/master/README.md) を翻訳したものです。
 
 # Reticulum
+**Reticulum** は Social Mixed Realityに特化した、ゲームネットワーキングとWeb APIのハイブリッドサーバーです。
 <!--Note: **Due to our small team size, we don't support setting up Reticulum locally due to restrictions on developer credentials. Although relatively difficult and new territory, you're welcome to set up this up yourself. In addition to running Reticulum locally, you'll need to also run [Hubs](https://github.com/mozilla/hubs) and [Dialog](https://github.com/mozilla/dialog) locally because the developer Dialog server is locked down and your local Reticulum will not connect properly)**-->
-注： **チームの規模が小さく、開発者に限界があるため、ローカルでのReticulumのセットアップはサポートしていません。比較的難しく、新しい分野ではありますが、ご自身でセットアップを行っていただくことは歓迎します。Reticulumをローカルで実行することに加えて、[Hubs](https://github.com/mozilla/hubs)と[Dialog](https://github.com/mozilla/dialog)もローカルで実行する必要があります。開発者用のDialogサーバーはロックダウンされており、ローカルのReticulumでは正しく接続できないためです**。
 
 <!--Reference [this discussion thread](https://github.com/mozilla/hubs/discussions/3323) for more information. -->
+
+>原作からの注： 開発チームの規模が小さく限界があるため、我々はローカルでの Reticulum のセットアップはサポートしません。それと同時に比較的難しく新しい分野ではありますので、ご自身でセットアップを行っていただくことは勉強になると思います。なお、 Reticulum をローカルで実行するには、[Hubs](https://github.com/mozilla/hubs)と [Dialog](https://github.com/mozilla/dialog) もローカルで実行する必要があります。なぜなら開発者用の Dialog サーバーはロックダウンされており、ローカルの Reticulum からは正しく接続できないためです。  
 詳細は[このディスカッションスレッド](https://github.com/mozilla/hubs/discussions/3323)をご覧ください。
 
 <!--A hybrid game networking and web API server, focused on Social Mixed Reality.-->
-Social Mixed Realityに特化した、ゲームネットワーキングとWeb APIのハイブリッドサーバーです。
 
 ## Development
 
