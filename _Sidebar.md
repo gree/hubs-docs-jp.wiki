@@ -80,6 +80,6 @@
 - [DigitalOceanクイックスタート](hubs-cloud-do-quick-start)
 
 # 日本語追加ドキュメント
-- [Hubs変更履歴](Hubs-ChangeLog)
+- [Hubs変更履歴](https://github.com/gree/hubs-docs-jp/wiki/Hubs-ChangeLog.md)
 - [Reticulum ReadMe](Reticulum-ReadMe)
 - [Dialog ReadMe](Dialog-ReadMe)
