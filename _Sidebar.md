@@ -81,4 +81,4 @@
 
 # 日本語追加ドキュメント
 - [Reticulum ReadMe](Reticulum-ReadMe)
-- [Dialog ReadMe](Dialog ReadMe)
+- [Dialog ReadMe](Dialog-ReadMe)
