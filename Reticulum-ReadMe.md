@@ -138,7 +138,7 @@ Hubs のランディングページを開いた状態で、ページ上部の「
 Reticulum を起動しているターミナルセッションに切り替え、https://hubs.local:4000/?auth_origin=hubs&auth_payload=XXXXX&auth_token=XXXX のようなURLを見つけます。
 
 <!--Navigate to that url in your browser to finish signing in.-->
-見つけたURLをブラウザで開くと、サインインが完了します。
+見つけたURLをブラウザで開くと、ログインが完了します。
 
 <!--### 6. Creating an Admin User-->
 ### 6. 管理者ユーザーの作成
@@ -151,7 +151,7 @@ Ret.Account |> Ret.Repo.all() |> Enum.at(0) |> Ecto.Changeset.change(is_admin: t
 ```
 
 <!--### 7. Start the Admin Portal server in local development mode-->
-### 7. Admin Portal サーバをローカル開発モードで起動
+### 7. Admin Portal サーバーをローカル開発モードで起動
 
 <!--When running locally, you will need to also run the admin portal, which routes to hubs.local:8989
 Using a separate terminal instance, navigate to the `hubs/admin` folder and use:-->
