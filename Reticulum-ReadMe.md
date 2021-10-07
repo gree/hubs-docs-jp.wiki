@@ -52,7 +52,7 @@ https://docs.ansible.com/ansible/latest/installation_guide/intro_installation.ht
 ### 2. Reticulum のセットアップ
 
 <!--Run the following commands at the root of the reticulum directory:-->
-以下のコマンドを reticulum ディレクトリのルートで実行してください。
+以下のコマンドを Reticulum ディレクトリのルートで実行してください。
 
 1. `mix deps.get`
 2. `mix ecto.create`
