@@ -2,7 +2,7 @@
 
 # dialog
 <!--Mediasoup based WebRTC SFU for Mozilla Hubs.-->
-Mozilla HubsのためのMediasoupベースのWebRTC SFU
+Mozilla Hubs のための Mediasoup ベースのWebRTC SFU
 
 ## Development
 <!-- 1. Clone repo -->
@@ -22,10 +22,10 @@ Mozilla HubsのためのMediasoupベースのWebRTC SFU
 
   <!-- * If using one of the public keys from hubs-ops (located in https://github.com/mozilla/hubs-ops/tree/master/ansible/roles/janus/files), you will need to convert it to standard pem format.    
     * e.g. for use with dev.reticulum.io:  `openssl rsa -in perms.pub.der.dev -inform DER -RSAPublicKey_in -out perms.pub.pem` -->
-5. reticulum permissions の公開鍵を `certs` フォルダに `perms.pub.pem` として追加するか、シェルの `AUTH_KEY` でファイルのパスを設定します。
+5. Reticulum permissions の公開鍵を `certs` フォルダに `perms.pub.pem` として追加するか、シェルの `AUTH_KEY` でファイルのパスを設定します。
 
 * hubs-ops (https://github.com/mozilla/hubs-ops/tree/master/ansible/roles/janus/files にある) の公開鍵の1つを使用する場合は、それを標準のpemフォーマットに変換する必要があります。   
-    * 例：dev.reticulum.ioで使用する場合：`openssl rsa -in perms.pub.der.dev -inform DER -RSAPublicKey_in -out perms.pub.pem`
+    * 例：dev.reticulum.io で使用する場合： `openssl rsa -in perms.pub.der.dev -inform DER -RSAPublicKey_in -out perms.pub.pem`
 
 <!-- 6. Start dialog with `MEDIASOUP_LISTEN_IP=XXX.XXX.XXX.XXX MEDIASOUP_ANNOUNCED_IP=XXX.XXX.XXX.XXX npm start` where `XXX.XXX.XXX.XXX` is the local IP address of the machine running the server. (In the case of a VM, this should be the internal IP address of the VM).
   * If you choose to set the paths for `HTTPS_CERT_FULLCHAIN`, `HTTPS_CERT_PRIVKEY` and/or `AUTH_KEY` you may also define them inline here as well. e.g.  -->
@@ -39,7 +39,7 @@ Mozilla HubsのためのMediasoupベースのWebRTC SFU
 7. ブラウザで https://localhost:4443/ にアクセスして、自己署名証明書を受け入れます。
 
 <!-- 8. You may now point Hubs/Reticulum to use `localhost:4443` as the WebRTC host/port.` -->
-8. これでHubs/ReticulumがWebRTCのホスト/ポートとして`localhost:4443`を使うように設定できます。
+8. これで Hubs/Reticulum が WebRTC のホスト/ポートとして `localhost:4443` を使うように設定できます。
 
 <!-- See `config.js` for all available configuration options. -->
 すべての利用可能な設定オプションについては、`config.js`を参照してください。
