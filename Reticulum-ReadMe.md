@@ -1,4 +1,5 @@
-このドキュメントは [Reticulum README](https://github.com/mozilla/reticulum/blob/master/README.md) を翻訳したものです。
+このドキュメントは原作 [Reticulum README](https://github.com/mozilla/reticulum/blob/master/README.md) を翻訳したものです。最新の情報は原作をご参照ください。  
+This document is a translation of the original [Reticulum README](https://github.com/mozilla/reticulum/blob/master/README.md). Please refer to the original for the latest information.
 
 # Reticulum
 **Reticulum** は Social Mixed Realityに特化した、ゲームネットワーキングとWeb APIのハイブリッドサーバーです。
