@@ -17,9 +17,9 @@ Hubは毎晩自動的にバックアップされます。 ハブの最新のバ�
   - RDSでデータベースクラスターを選択し、[Actions]で[Take Snapshot]をクリックします。
   - どのクラスターがHubのデータベースであるかがわからない場合は、 `AppDb` の「Outputs」スタックセクションにあります。
 - 新しい回復ポイントを作成するには：
-  - ファイルシステムIDを`StorageEFS`から、Vault名を`DailyBackupVault`から、IAMロールを`DailyBackupRole`から、CloudFormationのスタックの "Outputs "セクションから取得します。
-  - AWSバックアップコンソールで、「Protected Resources」に移動し、 `StorageEFS` で見たファイルシステムIDを選択します。
-  - [Create On-Demand backup]をクリックします。
+  - ファイルシステムIDを`StorageEFS`から、Vault名を`DailyBackupVault`から、IAMロールを`DailyBackupRole`から、CloudFormationのスタックの "Outputs "セクションから取得します。(訳注：2022/2/9に実施したところ `StorageEFSId` しかなかったです)
+  - AWSバックアップコンソールで、「保護されたリソース(Protected Resources)」に移動し、 `StorageEFS` で見たファイルシステムIDを選択します。
+  - [オンデマンドバックアップを作成(Create On-Demand backup)]をクリックします。
   - Vaultセクションでは、`DailyBackupVault`からVaultを選択し、「IAM」セクションでは、「Choose an IAM Role」を選択し、`DailyBackupRole`からIAMロールを選択します。
 
 このバックアップからの復元を計画している場合は、続行する前に、データベーススナップショットとストレージバックアップジョブの両方が完了していることを確認してください。 RDSの[スナップショット]セクションでスナップショットのステータスを確認し、AWS Backupの[ジョブ]セクションでバックアップのステータスを確認できます。
