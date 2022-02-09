@@ -4,6 +4,9 @@ title: スタックの更新
 sidebar_label: スタックの更新
 ---
 
+[Original:Updating the Stack](https://hubs.mozilla.com/docs/hubs-cloud-aws-updating-the-stack.html)
+
+
 スタック(Stack)の更新を実行することで、Hubsのスタックのさまざまな設定を変更できます。 これらの変更を行うときに、ダウンタイムは発生しません。 スタックを更新するには：
 
 - CloudFormationコンソールでスタックを選択します
