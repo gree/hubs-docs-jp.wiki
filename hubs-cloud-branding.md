@@ -1,5 +1,5 @@
 ---
-id: hubs-cloud-branding
+id: [hubs-cloud-branding](https://hubs.mozilla.com/docs/hubs-cloud-branding.html)
 title: Hubs Cloud ブランドガイドライン
 sidebar_label: 上級者: ブランドガイドライン
 ---
