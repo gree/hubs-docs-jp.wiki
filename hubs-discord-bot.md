@@ -19,22 +19,20 @@ Hubs Discord Botを使用すると、HubsルームをDiscordチャットサー�
 
 <!--<iframe width="560" height="315" src="https://www.youtube.com/embed/5HtRJolThZ8" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen mark="crwd-mark"></iframe>-->
 
-https://www.youtube.com/embed/
 
 [![https://www.youtube.com/watch?v=5HtRJolThZ8](https://img.youtube.com/vi/5HtRJolThZ8/0.jpg)](https://www.youtube.com/watch?v=5HtRJolThZ8)
 
 ## セットアップ
-あなたのルームが hubs.mozilla.com でホストされている場合。
-
-Hubs Cloudを使用していますか？ [Hubs Cloud serverにボットを追加](hubs-cloud-discord-bot) できます
+あなたのルームが hubs.mozilla.com でホストされている場合…
 
 1. [こちらをクリック](https://discordapp.com/oauth2/authorize?client_id=509129921826914304&permissions=536890368&scope=bot)して、Hubs Discord ボットをあなたの Discord サーバーに招待してください。
 2. Hubs を実行したいチャンネルを選択するか、新しいチャンネルを作成してください。
-3. これらのチャンネルでボットに適切なパーミッションを与えます（以下を参照）。
+3. これらのチャンネルでボットに適切なパーミッションを与えます（下を参照）。
 4. Hubs を実行させたいチャンネルに `Hubs` という名前の Webhook を作成します。(チャンネルの設定→連携サービス このウェブフックを使用して、チャットの橋渡しとHubsのステータス更新を送信します。
-このボットを試してみてください ボットが参加しているチャンネルに `!hubs` と入力して、できることをいくつか見てみましょう。
+5. ボットを試してみてください ボットが参加しているチャンネルに `!hubs` と入力して、できることをいくつか見てみましょう。
 
 Hubs Cloudをお使いの場合、このボットは[こちらから開発状況を確認してください](https://hubs.mozilla.com/docs/hubs-cloud-discord-bot.html)。
+（訳注：日本語版の[旧ドキュメント](https://github.com/gree/hubs-docs-jp/wiki/hubs-cloud-discord-bot)も存在します）
 
 
 ### ユーザーの権限：
@@ -51,6 +49,13 @@ Hubs Cloudをお使いの場合、このボットは[こちらから開発状況
     - ルームオーナーは、ルームの名前とシーンの変更、その他のルーム設定の変更、ルームの閉鎖が可能です。
     - 注意: ルームオーナーになれるのは、認証されたメールアドレスを持つディスコードユーザーのみです。
 - ディスコードパーミッションはディスコードロールを通してグローバルに設定するか、特定のチャンネルでそのユーザー/ロールに与えられるパーミッションのどちらかです。
+
+### ボットの権限
+このボットを動作させるには、いくつかのパーミッションが必要です。
+
+- "Send messages", "Read messages", "Embed links" は、チャンネルにリンクされた Hubs ルームと、チャンネル内で送信されるメッセージを Discord 上でブリッジするために必要です。
+- "Manage webhooks" は、ボットがチャットの橋渡しをするためのウェブフックを見つけて使用するために必要です。
+- "Manage channels" は、ボットがチャンネルのトピックを設定し、チャットをブリッジするために必要です。注意: サーバーにボットを追加する際、グローバルにこの権限を要求するのではなく、特定のグループやチャンネルでボットにこの権限を付与することをお勧めします。
 
 ### コマンド
 
