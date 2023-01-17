@@ -4,6 +4,10 @@ title: Discordボット
 ---
 [Original Page](https://hubs.mozilla.com/docs/hubs-discord-bot.html)
 
+訳注：`hubs!` コマンドや細かな設定については Discordのサービスポリシー変更のおかげで利用できなくなっていることが2022/9/7に開発者DOMさんよりアナウンスされてます（[公式Discord](https://discord.com/channels/498741086295031808/537752059991031818/1016816679503794316)）。
+
+> チャンネルのトピックにhubsのURLを入れることで、ルームバインディングのためにまだ動作するはずです。
+
 
 ## 概要
 Hubs Discord Botを使用すると、HubsルームをDiscordチャットサーバーに簡単に接続することができます。HubsルームがDiscordチャンネルに関連付けられると、ユーザーにはDiscordの役割に基づいた能力がHubsルームに割り当てられます。たとえば、Discord のオーナーやモデレーターは、Hubs ルームの設定を変更したり、ルーム内のユーザーをモデレートしたりすることができるようになります。
