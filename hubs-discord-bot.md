@@ -4,29 +4,50 @@ title: Discordボット
 ---
 
 ## 概要
-Hubs Discordボットを使用すると、HubsルームをDiscordチャットサーバーに簡単に接続できます。 HubsルームがDiscordチャンネルに関連付けられている場合、Discordのロールに基づいてHubsルームの機能がユーザーに割り当てられます。 たとえば、Discordのオーナーとモデレーターは、Hubsルームの設定を変更したり、ルーム内のユーザーを管理したりできます。
+Hubs Discord Botを使用すると、HubsルームをDiscordチャットサーバーに簡単に接続することができます。HubsルームがDiscordチャンネルに関連付けられると、ユーザーにはDiscordの役割に基づいた能力がHubsルームに割り当てられます。たとえば、Discord のオーナーやモデレーターは、Hubs ルームの設定を変更したり、ルーム内のユーザーをモデレートしたりすることができるようになります。
+
 
 ![Hubs Discordボット](img/discord-bot.jpeg)
 
-## 特徴
-* Hubsルームに参加しているユーザーを認証できます
-* Hubsで作成された写真とテキストチャットの記録を保存します
-* 誰かがHubsルームに参加したり、Hubsルームから退出したときに、Discordチャンネルに投稿します <iframe width="560" height="315" src="https://www.youtube.com/embed/5HtRJolThZ8" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen mark="crwd-mark"></iframe>
+## 機能
+
+* Hubsルームに参加するユーザーを認証することができます。
+* Hubsルームで作成されたテキストチャットや写真の記録を保存します。
+* Hubsルームに誰かが参加したときや退出したときに、Discordチャンネルに投稿します。
+
+<!--<iframe width="560" height="315" src="https://www.youtube.com/embed/5HtRJolThZ8" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen mark="crwd-mark"></iframe>-->
+
+https://www.youtube.com/embed/
+
+[![https://www.youtube.com/watch?v=5HtRJolThZ8](https://img.youtube.com/vi/5HtRJolThZ8/0.jpg)](https://www.youtube.com/watch?v=5HtRJolThZ8)
 
 ## セットアップ
+あなたのルームが hubs.mozilla.com でホストされている場合。
+
 Hubs Cloudを使用していますか？ [Hubs Cloud serverにボットを追加](hubs-cloud-discord-bot) できます
 
-1. [こちら](https://discordapp.com/oauth2/authorize?client_id=509129921826914304&permissions=536890368&scope=bot) をクリックしてあなたのDiscordサーバーにHubsのボットを招待します
-2. Hubsを実行するチャンネルを(複数)選択するか、新しいチャンネルを(複数)作成します
-3. これらのチャンネルにボットに適切な権限（以下参照）を与える
-3. 実行するチャンネルに「Hubs」という名前のWebhookを作成します。 この webhookを使用してチャットと接続し、Hubsのステータスアップデートを送信します。
-4. さぁ！ ボットを試してみましょう！ ボットが含まれているチャンネルに!hubsと入力して、実行できることを確認しましょう。
+1. [こちらをクリック](https://discordapp.com/oauth2/authorize?client_id=509129921826914304&permissions=536890368&scope=bot)して、Hubs Discord ボットをあなたの Discord サーバーに招待してください。
+2. Hubs を実行したいチャンネルを選択するか、新しいチャンネルを作成してください。
+3. これらのチャンネルでボットに適切なパーミッションを与えます（以下を参照）。
+4. Hubs を実行させたいチャンネルに「Hubs」という名前の Webhook を作成します。(チャンネルの設定-->統合) このウェブフックを使用して、チャットの橋渡しとHubsのステータス更新を送信します。
+このボットを試してみてください ボットが参加しているチャンネルに `!hubs` と入力して、できることをいくつか見てみましょう。
 
-### 権限：
-ボットが機能するには、いくつかの権限が必要です。
-* 「メッセージの送信」、「メッセージの読み取り」、および「埋め込みリンク」は、チャンネルにリンクされているHubsルームとDiscordのチャンネル内で送信されるメッセージを接続するために必要です。
-* 「ウェブフックの管理」は、ボットがチャットと接続するためのウェブフックを見つけて使用するために必要です。
-* ボットがチャンネルトピックを設定してチャットと接続するには、「チャンネルの管理」が必要です。 注：ボットをサーバーに追加するときに、この権限をサーバー全体にでなく、特定のグループまたはチャンネルのボットにこの権限を付与することをお勧めします。
+Hubs Cloudをお使いですか？このボットは[Hubs Cloudサーバーに追加](https://hubs.mozilla.com/docs/hubs-cloud-discord-bot.html)することができます。
+
+
+### ユーザー権限：
+
+あなたのルームのユーザー権限は、ボットがバインドされているチャンネルで Discord ロールが持っている権限を引き継ぎます。具体的には
+
+* 部屋に入るには、"チャンネルを見る" パーミッションが必要です。
+* モデレーターになるには、"Kick Members" 権限（および "View Channel" 権限）が必要です。
+ * モデレーターは、Hubsルームにいるメンバーをキックしたりミュートしたりすることができます。
+ * モデレーターは、オブジェクトの作成と操作、ドローイング、ビデオの共有が可能です（ルーム設定でこれらがオフになっている場合）。
+ * 注意：モデレーターになれるのは、Eメールが認証されているDiscordユーザーだけです。
+* ルームオーナーになるには、"チャンネル管理" (および "キックメンバー" と "チャンネルを見る") が必要です。
+ * ルームオーナーは、ルームの名前とシーンの変更、その他のルーム設定の変更、ルームの閉鎖が可能です。
+ * 注意: ルームオーナーになれるのは、認証されたメールアドレスを持つディスコードユーザーのみです。
+* ディスコードパーミッションはディスコードロールを通してグローバルに設定するか、特定のチャンネルでそのユーザー/ロールに与えられるパーミッションのどちらかです。
 
 ### コマンド
 
