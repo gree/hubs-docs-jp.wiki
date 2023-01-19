@@ -10,7 +10,7 @@ This document is a translation of the original [Hubs Blender Exporter and Import
 
 # インストール方法
 
-最新の[リリース](https://github.com/MozillaReality/hubs-blender-exporter/releases)から add-onのzipファイルをダウンロードしてください。
+最新の[リリース](https://github.com/MozillaReality/hubs-blender-exporter/releases)から [add-onのzipファイル(io_hubs_addon.zip)](https://github.com/MozillaReality/hubs-blender-exporter/releases/download/v1.0.0/io_hubs_addon.zip)をダウンロードしてください。
 
 <img alt="select add-on zip file" src="https://user-images.githubusercontent.com/837184/204576860-316b32de-8654-48a7-b9a7-3c0de1c1b652.png" width=685px height=330px />
 
