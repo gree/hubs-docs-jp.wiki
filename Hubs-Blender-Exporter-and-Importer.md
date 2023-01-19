@@ -1,5 +1,5 @@
-このドキュメントは原作 [Hubs Blender Exporter](https://github.com/MozillaReality/hubs-blender-exporter/) のドキュメントを翻訳したものです。  
-This document is a translation of the original [Hubs Blender Exporter v1.0.0 Release notes](https://github.com/MozillaReality/hubs-blender-exporter/). Please refer to the original for the latest information.
+このドキュメントは原作 [Hubs Blender Exporter and Importer](https://github.com/MozillaReality/hubs-blender-exporter/) のドキュメントを翻訳したものです。  
+This document is a translation of the original [Hubs Blender Exporter and Importer](https://github.com/MozillaReality/hubs-blender-exporter/). Please refer to the original for the latest information.
 
 # Hubs Blender Exporter and Importer
 
