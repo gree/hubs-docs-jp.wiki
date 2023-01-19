@@ -83,4 +83,4 @@
 - [Hubs変更履歴](https://github.com/gree/hubs-docs-jp/wiki/Hubs-ChangeLog.md)
 - [Reticulum ReadMe](Reticulum-ReadMe)
 - [Dialog ReadMe](Dialog-ReadMe)
-- [Blender Exporter](https://github.com/gree/hubs-docs-jp/wiki/Hubs-Blender-Exporter)
+- [Blender Exporter & Importer](https://github.com/gree/hubs-docs-jp/wiki/Hubs-Blender-Exporter-and-Importer)
