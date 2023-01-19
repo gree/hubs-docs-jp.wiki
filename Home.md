@@ -88,4 +88,5 @@
 # 日本語追加ドキュメント
 - [Reticulum ReadMe](Reticulum-ReadMe)
 - [Dialog ReadMe](Dialog-ReadMe)
+- [Blender Exporter and Importer](https://github.com/gree/hubs-docs-jp/wiki/Hubs-Blender-Exporter-and-Importer)
 
