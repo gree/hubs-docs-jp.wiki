@@ -19,7 +19,7 @@ Blenderで `Edit > Preferences > Add-ons`
 
 <img width="780" alt="in blender prefs install addon" src="https://user-images.githubusercontent.com/4493657/102955927-dcc56900-448b-11eb-8bfa-07e68b31cffd.png">
 
-Hubs アドオンがチェックされ、有効になっていることを確認します。
+「Generic: Hubs Blender Addon」をチェックして、有効になっていることを確認します。
 
 <img width="494" alt="hubs blender add-on installed" src="https://user-images.githubusercontent.com/4493657/102956859-c9b39880-448d-11eb-9f02-2f529f14c139.png">
 
