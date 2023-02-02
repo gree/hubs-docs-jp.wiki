@@ -90,3 +90,13 @@
 - [Dialog ReadMe](Dialog-ReadMe)
 - [Blender Exporter and Importer](https://github.com/gree/hubs-docs-jp/wiki/Hubs-Blender-Exporter-and-Importer)
 
+## 関連リポジトリ
+
+- [Hubs](https://github.com/mozilla/hubs) Hubs Client (MPL-2.0)
+- [Reticulum](https://github.com/mozilla/reticulum) Phoenixをベースとした、状態や存在を管理するためのバックエンド (MPL-2.0)
+- [NAF Janus Adapter](https://github.com/mozilla/naf-janus-adapter) - Janus SFUサービス用[Networked A-Frame](https://github.com/networked-aframe)(NAF)アダプター
+- [Dialog](https://github.com/mozilla/dialog) Mediasoup based WebRTC SFU (MPL-2.0)
+[Janus Gateway](https://github.com/meetecho/janus-gateway) - このクライアントでネットワークトラフィックを集中管理するために使用されるWebRTCプロキシ
+[Janus SFU Plugin](https://github.com/mozilla/janus-plugin-sfu) - SFUとして動作させるためのJanus用プラグイン
+[Hubs-Ops](https://github.com/mozilla/hubs-ops) -  AWS上で必要なバックエンドサービスを稼働させるためのInfrastructure as Code + 管理ツール。
+- [botmatic](https://github.com/MozillaReality/botomatic)
